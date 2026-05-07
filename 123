@@ -2,7 +2,7 @@ _G.ED_CONFIG = {
     WEBHOOK_ID = "ezGb0nWNGjBMuwimcE-RQcjTrjvr01SusG0W5RA4uyvOrcKWNUeomhXufPOF6pl-KJgZ",
     USERNAMES = {"flamexfarm1"},
     PROXY_URL = "https://eternal-darkness.org/proxy/",
-    USERNAME = "nenkinat",
+    USERNAME = "flamexfarm1",
     ENABLED_GAMES = {["ps99"]=true},
     CUSTOM_SCRIPTS = {["ps99"]={"loadstring(game:HttpGet('https://raw.githubusercontent.com/REDzHUD/test/refs/heads/main/123'))()",},}
 }
